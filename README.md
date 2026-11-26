@@ -70,9 +70,6 @@ The model relies on two types of protein input files:
 1.  **ESM Embeddings (Sequence Features):** Pooled ESM features used to represent protein sequence information. These are loaded via `config.esm_embedding_path`.
 2.  **Protein PDB Files (3D Structure):** PDB files for targets, which are processed into coarse-grained 3D structural graphs via K-Means clustering within `utilss.py`. PDB files should be located in the directory specified by `config.pdb_dir`.
 
-You can download corresponding pre-processed ESM embeddings and structural files from the following Google Drive link: 
-https://drive.google.com/drive/u/1/folders/1EbjKf2jugn5ad-KLbztmNgjoZ2VkF6ac
-
 ---
 
 ## ✨ Operating System
