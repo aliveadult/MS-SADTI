@@ -19,7 +19,7 @@ class Configs:
         self.random_state = 42 
         
         # Binary classification threshold
-        self.affinity_threshold = 7.0
+        # self.affinity_threshold = 7.0
         
         # --- ESM embedding settings (new) ---
         self.esm_embedding_path = '# Please modify the data_path acc'
