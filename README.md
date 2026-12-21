@@ -37,20 +37,6 @@ To comprehensively evaluate the effectiveness and generalizability of the propos
 
 All datasets are curated with positive (experimentally validated) and negative (randomly sampled or experimentally determined non-interacting) pairs, and are evaluated using a 5-fold cross-validation methodology. Collectively, these benchmarks supply **14,256 unique drugs** and **68,235 distinct proteins**, generating **394,046 positive/negative interaction labels** for rigorous evaluation.
 
-### Binary Drug–Target Interaction Benchmarks
-
-| Dataset | Drugs | Targets | Interactions | Positive Pair | Negative Pair |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Human** | 852 | 1,052 | 6,212 | 3,369 | 2,843 |
-| **C.elegans** | 2,504 | 1,434 | 7,511 | 4,000 | 3,511 |
-| **BindingDB** | 811 | 49,567 | 60,780 | 33,777 | 27,003 |
-| **DrugBank** | 1,788 | 2,468 | 19,298 | 9,649 | 9,649 |
-| **Davis** | 68 | 379 | 25,772 | 7,320 | 18,452 |
-| **KIBA** | 2,068 | 299 | 118,254 | 22,154 | 94,196 |
-| **BIOSNAP** | 4,510 | 2,181 | 27,482 | 13,741 | 13,741 |
-| **E** | 444 | 660 | 5,840 | 2,920 | 2,920 |
-| **GPCR** | 567 | 296 | 6,197 | 3,098 | 3,099 |
-| **IC** | 210 | 204 | 2,950 | 1,475 | 1,475 |
 
 ### 🔗 Data Sources and Reproducibility
 
