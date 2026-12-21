@@ -68,8 +68,7 @@ To facilitate experimental replication, the specific sources and official links 
 The model relies on two types of protein input files. Users must generate the corresponding ESM embeddings and ESM3-predicted PDB files themselves from the target protein sequences before running the model, using the official resources below.
 
 1. ESM Embeddings (Sequence Features): Pooled ESM features represent protein sequence information. Follow the official ESM feature extraction instructions to generate these features using the ESM model required by this project, and specify the resulting feature file through config.esm_embedding_path.
-2. 
-3. ESM3-Generated PDB Files (3D Structure): Generate protein structures using the official ESM3 platform or follow the official ESM3 repository instructions, and export the structures as PDB files. Place these files in the directory specified by config.pdb_dir. They are then processed into coarse-grained 3D structural graphs via K-Means clustering in utilss.py.
+2. ESM3-Generated PDB Files (3D Structure): Generate protein structures using the official ESM3 platform or follow the official ESM3 repository instructions, and export the structures as PDB files. Place these files in the directory specified by config.pdb_dir. They are then processed into coarse-grained 3D structural graphs via K-Means clustering in utilss.py.
 
 ---
 
