@@ -65,10 +65,11 @@ To facilitate experimental replication, the specific sources and official links 
 6.  **E, GPCR, & IC**: Sourced from the Yamanishi et al. (2008) "gold standard" datasets, available via the KEGG BRITE database (https://www.genome.jp/kegg/brite.html). These categories represent Enzymes (E), G Protein-Coupled Receptors (GPCR), and Ion Channels (IC).
 
 ### Protein Information
-The model relies on two types of protein input files:
+The model relies on two types of protein input files. Users must generate the corresponding ESM embeddings and ESM3-predicted PDB files themselves from the target protein sequences before running the model, using the official resources below.
 
-1.  **ESM Embeddings (Sequence Features):** Pooled ESM features used to represent protein sequence information. These are loaded via `config.esm_embedding_path`.
-2.  **Protein PDB Files (3D Structure):** PDB files for targets, which are processed into coarse-grained 3D structural graphs via K-Means clustering within `utilss.py`. PDB files should be located in the directory specified by `config.pdb_dir`.
+1. ESM Embeddings (Sequence Features): Pooled ESM features represent protein sequence information. Follow the official ESM feature extraction instructions to generate these features using the ESM model required by this project, and specify the resulting feature file through config.esm_embedding_path.
+2. 
+3. ESM3-Generated PDB Files (3D Structure): Generate protein structures using the official ESM3 platform or follow the official ESM3 repository instructions, and export the structures as PDB files. Place these files in the directory specified by config.pdb_dir. They are then processed into coarse-grained 3D structural graphs via K-Means clustering in utilss.py.
 
 ---
 
@@ -93,9 +94,7 @@ Install ESM Model (Optional)
 If you need to regenerate protein sequence features, install the ESM libraries:
 Bash
 pip install fair-esm
-pip install git+[https://github.com/facebookresearch/esm.git](https://github.com/facebookresearch/esm.git)
-You will also need to manually download the pre-trained ESM-3 weight file from the official repository and place it in the appropriate location:
-[https://hf-mirror.com/EvolutionaryScale/esm3-sm-open-v1/tree/main/data](https://hf-mirror.com/EvolutionaryScale/esm3-sm-open-v1/tree/main/data)
+pip install git+[https://github.com/facebookresearch/esm.git]
 
 🖥️ Run Code
 After thorough preparation and configuration in configss.py, the code file can be run from the root directory:
