@@ -1,3 +1,9 @@
+import os
+import warnings
+os.environ['PYTHONWARNINGS'] = 'ignore'
+warnings.filterwarnings('ignore')
+from rdkit import RDLogger
+RDLogger.DisableLog('rdApp.*')
 import pandas as pd
 import torch
 from torch.utils.data import Dataset, DataLoader
@@ -7,28 +13,15 @@ from rdkit import Chem
 from rdkit.Chem import AllChem
 from tqdm import tqdm
 import numpy as np
-import os 
 import torch.nn.functional as F
 from torch.nn.utils.rnn import pad_sequence as torch_pad_sequence
 from configss import Configs
-from rdkit import RDLogger 
 import pickle 
-
-# --- New Biopython imports and clustering/graph processing ---
 from Bio.PDB import PDBParser
 from sklearn.cluster import KMeans
 from collections import defaultdict
 from itertools import combinations
 from Bio.PDB import Selection 
-# ----------------------------------------
-
-# Suppress RDKit warnings
-try:
-    lg = RDLogger.logger()
-    lg.setLevel(RDLogger.ERROR) 
-except ImportError:
-    pass
-
 # Define common pharmacophore SMARTS patterns (simplified example)
 PHARMACOPHORE_SMARTS = {
     'Aromatic': '[a]',
