@@ -57,10 +57,3 @@ The model relies on two types of protein input files. Users must generate the co
 2. ESM3-Generated PDB Files (3D Structure): Generate protein structures using the official ESM3 platform or follow the official ESM3 repository instructions, and export the structures as PDB files. Place these files in the directory specified by config.pdb_dir. They are then processed into coarse-grained 3D structural graphs via K-Means clustering in utilss.py.
 
 ---
-
-## ✨ Operating System
-MS-SADTI was developed and tested on a Linux environment with CUDA 12.4.
-
-**Hardware:** Two NVIDIA GeForce RTX 4090 (24G).
-
----
