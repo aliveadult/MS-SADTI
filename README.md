@@ -35,9 +35,6 @@ The project structure is organized around feature extraction, model definition, 
 
 To comprehensively evaluate the effectiveness and generalizability of the proposed method, we conduct experiments on **ten publicly available binary drug–target interaction (DTI) benchmarks**. 
 
-All datasets are curated with positive (experimentally validated) and negative (randomly sampled or experimentally determined non-interacting) pairs, and are evaluated using a 5-fold cross-validation methodology. Collectively, these benchmarks supply **14,256 unique drugs** and **68,235 distinct proteins**, generating **394,046 positive/negative interaction labels** for rigorous evaluation.
-
-
 ### 🔗 Data Sources
 
 To facilitate experimental replication, the specific sources and official links for each dataset are listed below:
